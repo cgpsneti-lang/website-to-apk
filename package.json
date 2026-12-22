@@ -1,0 +1,9 @@
+{
+  "name": "website-to-apk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build Android APK wrappers for websites",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
